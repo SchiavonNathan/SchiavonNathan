@@ -825,6 +825,6 @@
 
   <!-- Bottom Specification Line -->
   <line x1="36" y1="264" x2="864" y2="264" stroke="#dbd8cf" stroke-width="1" />
-  <text x="36" y="287" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.06em" fill="#7a766d">ELASTIC · OPENTELEMETRY · PROMETHEUS · GRAFANA · ZABBIX · SPLUNK · DYNATRACE</text>
+  <text x="36" y="287" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.06em" fill="#7a766d">OPENTELEMETRY · ELASTIC · GRAFANA · ZABBIX · KUBERNETES · AWS · TERRAFORM</text>
   <text x="864" y="287" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.06em" fill="#141413">2× NASA SPACE APPS</text>
 </svg>

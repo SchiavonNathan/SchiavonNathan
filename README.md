@@ -33,11 +33,11 @@
 
 ### `01` · About
 
-**Observability Engineer, SRE & Platform-focused DevOps engineer** building reliable monitoring, end-to-end telemetry pipelines, and cloud-native infrastructure for distributed systems.
+**Observability Engineer, SRE & Platform-focused DevOps professional** building reliable, scalable monitoring, telemetry, and cloud-native infrastructure for distributed systems.
 
-- **Current Role:** **Observability Engineer** at **DXC Technology**, leading large-scale administration, deployment, and optimization of global observability environments across **Elastic Stack, OpenTelemetry, Prometheus, VictoriaMetrics, Zabbix, Splunk, and Dynatrace**. Technical lead on implementation and reliability improvement initiatives for major enterprise players including **Vale S.A., VLI, TecBan, and Carrefour** — combining SRE practices, ITSM & alerting automation, toil reduction, RCA, and MTTR optimization.
+- **Current Role:** **Observability Engineer** at **DXC Technology**, leading large-scale administration, deployment, and optimization of global observability environments across **Elastic Stack, OpenTelemetry, Prometheus, VictoriaMetrics, Zabbix, Splunk, and Dynatrace**. Technical lead on implementation and reliability improvement initiatives for major enterprise players including **Vale S.A., VLI, TecBan, and Carrefour** — helping engineering and operations teams achieve end-to-end visibility, automate operations, reduce alert fatigue, and lower MTTR.
 - **Previous Experience:** Technical Lead & Observability/Infrastructure Analyst at **Trade Technology**, leading monitoring deployments and client support for organizations including **Viracopos, GTF, Bruning Tecnometal, and Bertolin**, and co-designing **Tradewatch** (unified Security, APM, and Infrastructure observability platform).
-- **Software Engineering Edge:** Hands-on background in **Python, TypeScript/NestJS, Go, and PostgreSQL** — enabling direct OpenTelemetry application instrumentation, custom automation tooling, and internal platforms beyond standard dashboards.
+- **Software Engineering Edge:** Combining hands-on Observability, SRE, and Infrastructure engineering with a solid Software Engineering background (**Python, TypeScript/NestJS, SQL/PostgreSQL**) — going beyond dashboards to design telemetry pipelines, automate infrastructure and operational workflows, and instrument applications directly with OpenTelemetry.
 - **Technical Content:** Sharing analyses on Observability, OpenTelemetry, AI & Automation, and Systems Architecture on [YouTube (@SchiavonNathan)](https://www.youtube.com/@SchiavonNathan).
 - **Education:** B.Sc. in Software Engineering *(in progress, expected 2027)* & Associate Degree in Systems Analysis and Development *(UniCesumar)*.
 
@@ -49,7 +49,7 @@
   </picture>
 </p>
 
-### `02` · Observability & Engineering Stack
+### `02` · Core Expertise & Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/OpenTelemetry-181816?style=for-the-badge&logo=opentelemetry&logoColor=d98245" alt="OpenTelemetry" />
@@ -59,21 +59,24 @@
   <img src="https://img.shields.io/badge/Zabbix_ZCU-181816?style=for-the-badge&logo=zabbix&logoColor=d98245" alt="Zabbix" />
   <img src="https://img.shields.io/badge/Splunk-181816?style=for-the-badge&logo=splunk&logoColor=eceae4" alt="Splunk" />
   <img src="https://img.shields.io/badge/Dynatrace-181816?style=for-the-badge&logo=dynatrace&logoColor=d98245" alt="Dynatrace" />
-  <img src="https://img.shields.io/badge/Kubernetes-181816?style=for-the-badge&logo=kubernetes&logoColor=eceae4" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Terraform-181816?style=for-the-badge&logo=terraform&logoColor=d98245" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Docker-181816?style=for-the-badge&logo=docker&logoColor=eceae4" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-181816?style=for-the-badge&logo=linux&logoColor=d98245" alt="Linux" />
-  <img src="https://img.shields.io/badge/Python-181816?style=for-the-badge&logo=python&logoColor=eceae4" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-181816?style=for-the-badge&logo=go&logoColor=d98245" alt="Go" />
+  <img src="https://img.shields.io/badge/AWS-181816?style=for-the-badge&logoColor=eceae4" alt="AWS" />
+  <img src="https://img.shields.io/badge/Kubernetes-181816?style=for-the-badge&logo=kubernetes&logoColor=d98245" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Terraform-181816?style=for-the-badge&logo=terraform&logoColor=eceae4" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Docker-181816?style=for-the-badge&logo=docker&logoColor=d98245" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-181816?style=for-the-badge&logo=linux&logoColor=eceae4" alt="Linux" />
+  <img src="https://img.shields.io/badge/Python-181816?style=for-the-badge&logo=python&logoColor=d98245" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-181816?style=for-the-badge&logo=typescript&logoColor=eceae4" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/NestJS-181816?style=for-the-badge&logo=nestjs&logoColor=d98245" alt="NestJS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-181816?style=for-the-badge&logo=postgresql&logoColor=eceae4" alt="PostgreSQL" />
 </p>
 
 | Domain | Technologies |
 | :--- | :--- |
 | **Observability & Monitoring** | OpenTelemetry, Elastic Stack (Elasticsearch, Logstash, Kibana, Beats, APM), Grafana Stack (Grafana, Prometheus, Loki, Tempo, Mimir), VictoriaMetrics, Splunk, Dynatrace, Jaeger, Zabbix (ZCU) |
-| **Cloud, Containers & Infra** | AWS, Oracle Cloud (OCI), Kubernetes (K8s), Docker, Linux, Windows Server, Virtualization, Networking (Fortinet) |
-| **IaC, SRE & Automation** | Terraform, Python, Go, Bash / Shell Script, PowerShell, CI/CD, Rundeck, n8n, ITSM Automation, SLOs & Incident Response |
+| **Cloud, Containers & Platform** | AWS, Oracle Cloud (OCI), Kubernetes (K8s), Docker, Linux, Windows Server, Virtualization, Networking (Fortinet) |
+| **IaC, DevOps & Automation** | Terraform, Python, Bash / Shell Scripting, PowerShell, CI/CD, Rundeck, n8n, ITSM Automation |
 | **Software Engineering** | TypeScript, Node.js, NestJS, React, PostgreSQL, REST APIs, Automated Testing (Jest) |
+| **Reliability Engineering** | Proactive Alerting, Alert-Fatigue Reduction, Incident Troubleshooting, RCA, Post-Mortems & MTTR Optimization |
 
 <p align="center">
   <picture>
