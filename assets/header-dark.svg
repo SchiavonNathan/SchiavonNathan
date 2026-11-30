@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="100%" role="img" aria-label="Nathan Schiavon — Observability Engineer, SRE, Platform &amp; DevOps">
+  <defs>
+    <pattern id="dot-grid-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#eceae4" opacity="0.06" />
+    </pattern>
+
+    <linearGradient id="accent-fade-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d98245" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#d98245" stop-opacity="0.25" />
+    </linearGradient>
+
+    <linearGradient id="scan-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d98245" stop-opacity="0" />
+      <stop offset="50%" stop-color="#d98245" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#d98245" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="card-clip-dark">
+      <rect x="560" y="80" width="304" height="118" rx="6" />
+    </clipPath>
+
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes scanX {
+        0% { transform: translateX(-70px); }
+        100% { transform: translateX(340px); }
+      }
+      @keyframes spanBreath {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 0.45; }
+      }
+      .live-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+      .scan-bar { animation: scanX 5.5s linear infinite; }
+      .span-a { animation: spanBreath 3.2s ease-in-out infinite; }
+      .span-b { animation: spanBreath 3.2s ease-in-out 0.8s infinite; }
+      .span-c { animation: spanBreath 3.2s ease-in-out 1.6s infinite; }
+      .span-d { animation: spanBreath 3.2s ease-in-out 2.4s infinite; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background (Matches portfolio #111110) -->
+  <rect x="0.5" y="0.5" width="899" height="259" rx="8" fill="#111110" stroke="#262522" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="258" rx="7.5" fill="url(#dot-grid-dark)" />
+
+  <!-- Subtle Pixel Constellation (Nod to Portfolio Sky Canvas & NASA Space Apps) -->
+  <g fill="#eceae4" opacity="0.22">
+    <rect x="500" y="88" width="2" height="2" />
+    <rect x="526" y="112" width="2" height="2" opacity="0.6" />
+    <rect x="514" y="158" width="2" height="2" opacity="0.45" />
+    <rect x="536" y="182" width="2" height="2" fill="#d98245" opacity="0.85" />
+  </g>
+
+  <!-- Top Editorial Specification Bar -->
+  <g>
+    <!-- Geometric NS Monogram (Matches portfolio icon.svg) -->
+    <rect x="36" y="20" width="28" height="28" rx="4" fill="#181816" stroke="#262522" stroke-width="1" />
+    <g transform="translate(36, 20) scale(0.875)">
+      <path d="M6.5 23V9h2.25l5.05 9.45V9H16v14h-2.25L8.7 13.55V23H6.5Z" fill="#eceae4" />
+      <path d="M21.85 23.25c-1.85 0-3.25-.55-4.1-1.55l1.45-1.55c.65.72 1.52 1.12 2.68 1.12 1.15 0 1.88-.47 1.88-1.26 0-.74-.45-1.1-1.78-1.38l-.92-.2c-2.08-.44-3.12-1.45-3.12-3.18 0-1.92 1.56-3.28 3.92-3.28 1.68 0 2.95.52 3.82 1.44l-1.38 1.5c-.62-.62-1.42-.97-2.46-.97-1.02 0-1.66.44-1.66 1.16 0 .68.46 1.04 1.66 1.3l.94.2c2.22.46 3.24 1.45 3.24 3.22 0 2.02-1.62 3.41-4.17 3.41Z" fill="#d98245" />
+    </g>
+
+    <text x="76" y="38.5" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#a19e95">nathan.schiavon</text>
+
+    <text x="848" y="38.5" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.06em" fill="#d98245">MARINGÁ, BR · DXC TECHNOLOGY</text>
+    <circle cx="860" cy="34.5" r="3.2" fill="#d98245" class="live-dot" />
+  </g>
+
+  <line x1="36" y1="62" x2="864" y2="62" stroke="#262522" stroke-width="1" />
+
+  <!-- Main Editorial Identity Block -->
+  <g>
+    <text x="36" y="120" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.03em" fill="#eceae4">Nathan Schiavon</text>
+
+    <text x="36" y="150" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="500" fill="#d98245">Observability Engineer · SRE · Platform &amp; DevOps</text>
+
+    <text x="36" y="178" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a19e95">End-to-end telemetry, cloud-native reliability &amp; operational automation.</text>
+  </g>
+
+  <!-- Right Panel: Minimalist OpenTelemetry Trace Waterfall -->
+  <g>
+    <rect x="560" y="80" width="304" height="118" rx="6" fill="#181816" stroke="#262522" stroke-width="1" />
+
+    <!-- Animated subtle telemetry scan -->
+    <g clip-path="url(#card-clip-dark)">
+      <rect x="560" y="80" width="64" height="118" fill="url(#scan-grad-dark)" class="scan-bar" />
+    </g>
+
+    <!-- Panel Header -->
+    <text x="574" y="99" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.08em" fill="#6e6b63">TELEMETRY // TRACE WATERFALL</text>
+    <text x="850" y="99" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.06em" fill="#d98245">OTLP</text>
+    <line x1="574" y1="108" x2="850" y2="108" stroke="#262522" stroke-width="1" />
+
+    <!-- Span Row 1: ingress -->
+    <text x="574" y="126" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#c9c6bd">gateway</text>
+    <rect x="652" y="118" width="198" height="10" rx="2" fill="#262522" />
+    <rect x="652" y="118" width="188" height="10" rx="2" fill="url(#accent-fade-dark)" class="span-a" />
+
+    <!-- Span Row 2: otel-collector -->
+    <text x="574" y="146" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#c9c6bd">otel-col</text>
+    <rect x="652" y="138" width="198" height="10" rx="2" fill="#262522" />
+    <rect x="668" y="138" width="136" height="10" rx="2" fill="#eceae4" opacity="0.72" class="span-b" />
+
+    <!-- Span Row 3: metrics / logs -->
+    <text x="574" y="166" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#c9c6bd">lgtm/elk</text>
+    <rect x="652" y="158" width="198" height="10" rx="2" fill="#262522" />
+    <rect x="708" y="158" width="96" height="10" rx="2" fill="#d98245" opacity="0.82" class="span-c" />
+
+    <!-- Span Row 4: alert / itsm -->
+    <text x="574" y="186" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#c9c6bd">slo/itsm</text>
+    <rect x="652" y="178" width="198" height="10" rx="2" fill="#262522" />
+    <rect x="782" y="178" width="62" height="10" rx="2" fill="#a19e95" opacity="0.75" class="span-d" />
+  </g>
+
+  <!-- Bottom Specification Rule & Line -->
+  <line x1="36" y1="216" x2="864" y2="216" stroke="#262522" stroke-width="1" />
+
+  <text x="36" y="241" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.06em" fill="#6e6b63">OPENTELEMETRY · ELASTIC · GRAFANA · KUBERNETES · AWS · TERRAFORM</text>
+  <text x="864" y="241" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.06em" fill="#eceae4">2× NASA SPACE APPS</text>
+</svg>

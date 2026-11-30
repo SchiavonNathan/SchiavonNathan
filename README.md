@@ -1,57 +1,100 @@
-<h1 align="center">Nathan Schiavon</h1>
-
 <p align="center">
-  <b>SRE & Observability Engineer</b> | Specialized in Distributed Systems, Infrastructure as Code, and Scalable Architectures.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img src="./assets/header-dark.svg" width="100%" alt="Nathan Schiavon — Observability Engineer, SRE, Platform & DevOps" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/schiavonnathan/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://nathanschiavon.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-nathanschiavon.vercel.app-d98245?style=for-the-badge&labelColor=181816" alt="Portfolio" />
   </a>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=SchiavonNathan.SchiavonNathan" alt="visitors" />
+  <a href="https://www.linkedin.com/in/schiavonnathan/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-schiavonnathan-181816?style=for-the-badge&logo=linkedin&logoColor=eceae4" alt="LinkedIn" />
+  </a>
+  <a href="https://www.youtube.com/@SchiavonNathan" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-@SchiavonNathan-181816?style=for-the-badge&logo=youtube&logoColor=d98245" alt="YouTube" />
+  </a>
+  <a href="mailto:nathanmestrepk@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-181816?style=for-the-badge&logo=gmail&logoColor=eceae4" alt="Email" />
+  </a>
 </p>
+
+---
+
+### About
+
+**Observability Engineer, SRE & Platform-focused DevOps engineer** building reliable monitoring, end-to-end telemetry pipelines, and cloud-native infrastructure for distributed systems.
+
+- **Current Role:** Observability Engineer on global enterprise projects at **DXC Technology** — focused on full-stack visibility, ITSM & alerting automation, toil reduction, RCA, post-mortems, and MTTR optimization.
+- **Previous Experience:** Technical Lead & Observability/Infrastructure Analyst at **Trade Technology**, where I co-designed and built **Tradewatch**, a unified observability product integrating Security, APM, and Infrastructure telemetry.
+- **Software Engineering Edge:** Hands-on background in **Python, TypeScript/NestJS, Go, and PostgreSQL** — allowing me to go beyond dashboards to instrument applications with OpenTelemetry, build custom automation tooling, and ship internal platforms.
+- **Content & Community:** Sharing breakdowns on Observability, OpenTelemetry, AI & Automation, and Systems Architecture on [YouTube (@SchiavonNathan)](https://www.youtube.com/@SchiavonNathan).
+- **Education:** B.Sc. in Software Engineering *(in progress, expected 2027)* & Associate Degree in Systems Analysis and Development *(UniCesumar)*.
+
+---
+
+### Observability & Engineering Stack
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Solving+complexity+with+Observability;Architecting+Reliable+Systems;Go+%7C+OpenTelemetry+%7C+Linux+%7C+Kubernetes;NASA+Space+Apps+Winner+(2x)" alt="typing intro" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-181816?style=for-the-badge&logo=opentelemetry&logoColor=d98245" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Elastic_Stack-181816?style=for-the-badge&logo=elastic&logoColor=eceae4" alt="Elastic Stack" />
+  <img src="https://img.shields.io/badge/Grafana_LGTM-181816?style=for-the-badge&logo=grafana&logoColor=d98245" alt="Grafana LGTM" />
+  <img src="https://img.shields.io/badge/Prometheus-181816?style=for-the-badge&logo=prometheus&logoColor=eceae4" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Zabbix_ZCU-181816?style=for-the-badge&logo=zabbix&logoColor=d98245" alt="Zabbix" />
+  <img src="https://img.shields.io/badge/Kubernetes-181816?style=for-the-badge&logo=kubernetes&logoColor=eceae4" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Terraform-181816?style=for-the-badge&logo=terraform&logoColor=d98245" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Docker-181816?style=for-the-badge&logo=docker&logoColor=eceae4" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-181816?style=for-the-badge&logo=linux&logoColor=d98245" alt="Linux" />
+  <img src="https://img.shields.io/badge/Python-181816?style=for-the-badge&logo=python&logoColor=eceae4" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-181816?style=for-the-badge&logo=go&logoColor=d98245" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-181816?style=for-the-badge&logo=typescript&logoColor=eceae4" alt="TypeScript" />
 </p>
 
----
-
-## About Me
-
-- **Observability & IT Infrastructure Analyst** at DXC Technology, focused on high-availability environments.
-- Former **Tech Lead & Architect** at Trade Technology, where I conceived **Tradewatch** (Integrated Security, Monitoring & Observability solution).
-- **2x NASA Space Apps Challenge Winner** (2nd place), building tech for neurodivergent inclusion.
-- Deep expertise in **OpenTelemetry**, **Zabbix (ZCU Certified)**, and the **LGTM Stack** to reduce MTTR and increase system visibility.
+| Domain | Technologies |
+| :--- | :--- |
+| **Observability & Monitoring** | OpenTelemetry, Elastic Stack (Elasticsearch, Logstash, Kibana, Beats, APM), Grafana Stack (Grafana, Prometheus, Loki, Tempo, Mimir), VictoriaMetrics, Jaeger, Zabbix (ZCU) |
+| **Cloud, Containers & Infra** | AWS, Oracle Cloud (OCI), Kubernetes (K8s), Docker, Linux, Windows Server, Virtualization, Networking (Fortinet) |
+| **IaC, SRE & Automation** | Terraform, Python, Go, Bash / Shell Script, PowerShell, CI/CD, Rundeck, n8n, ITSM Automation, SLOs & Incident Response |
+| **Software Engineering** | TypeScript, Node.js, NestJS, React, PostgreSQL, REST APIs, Automated Testing (Jest) |
 
 ---
 
-## Tech Stack
+### Selected Work & Open-Source Projects
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=go,ts,nodejs,nestjs,postgres,linux,docker,kubernetes,ansible,terraform" alt="languages and tools" />
-</div>
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **[kong-gateway-observability](https://github.com/SchiavonNathan/kong-gateway-observability)** | End-to-end API Gateway observability stack (metrics, logs & distributed tracing) | Kong, OpenTelemetry, Prometheus, Loki, Jaeger, Grafana |
+| **[terraform-aws-nginx-server](https://github.com/SchiavonNathan/terraform-aws-nginx-server)** | Infrastructure as Code provisioning on AWS | Terraform (HCL), AWS, Nginx |
+| **[p1-k8s-kind-helm](https://github.com/SchiavonNathan/p1-k8s-kind-helm)** | Local Kubernetes cluster & workload packaging with Helm | Kubernetes, Kind, Helm |
+| **[dashboards-grafana-portfolio](https://github.com/SchiavonNathan/dashboards-grafana-portfolio)** | Curated Grafana dashboards for infrastructure & service telemetry | Grafana, Prometheus, PromQL |
+| **[zabbix-proxy-monitor](https://github.com/SchiavonNathan/zabbix-proxy-monitor)** | Proxy health monitor with service map & proactive alerting | Python, Flask, Zabbix API, JS |
+| **[unsupported-items-analyzer](https://github.com/SchiavonNathan/unsupported-items-analyzer)** | Automated diagnostics for failing monitoring items at scale | Python, Zabbix API |
+
+> Enterprise product & operational initiatives (**Tradewatch**, **ITSM & Toil Automation**) are documented in detail on my [portfolio](https://nathanschiavon.vercel.app/).
 
 ---
 
-## Observability & Reliability Ecosystem
+### Certifications & Recognition
+
+| Credential / Award | Issuer | Year |
+| :--- | :--- | :---: |
+| **Elastic Observability Engineer** | Elastic | 2026 |
+| **Oracle Cloud Infrastructure 2025 Certified Foundations Associate** | Oracle | 2026 |
+| **Zabbix Certified User (ZCU)** | Zabbix | 2025 |
+| **LFS148: Getting Started with OpenTelemetry** | The Linux Foundation | 2025 |
+| **GitHub Foundations** | GitHub | 2025 |
+| **2× 2nd Place — NASA International Space Apps Challenge** | NASA Space Apps (Maringá) | 2024 · 2025 |
+
+---
+
+### GitHub Activity
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Zabbix_Certified-D40000?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/VictoriaMetrics-621773?style=for-the-badge" alt="VictoriaMetrics" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SchiavonNathan&locale=en&mode=weekly&background=111110&border=262522&stroke=262522&ring=d98245&fire=d98245&currStreakNum=eceae4&sideNums=eceae4&currStreakLabel=d98245&sideLabels=a19e95&dates=6e6b63&border_radius=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=SchiavonNathan&locale=en&mode=weekly&background=f3f2ee&border=dbd8cf&stroke=dbd8cf&ring=c25e1e&fire=c25e1e&currStreakNum=141413&sideNums=141413&currStreakLabel=c25e1e&sideLabels=5c5952&dates=7a766d&border_radius=8" />
+    <img src="https://streak-stats.demolab.com?user=SchiavonNathan&locale=en&mode=weekly&background=111110&border=262522&stroke=262522&ring=d98245&fire=d98245&currStreakNum=eceae4&sideNums=eceae4&currStreakLabel=d98245&sideLabels=a19e95&dates=6e6b63&border_radius=8" height="165" alt="GitHub Streak Stats" />
+  </picture>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LGTM%20Stack-Loki%20%7C%20Grafana%20%7C%20Tempo%20%7C%20Mimir-1F2937?style=for-the-badge" alt="LGTM Stack" />
-</p>
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SchiavonNathan&locale=en&mode=weekly&theme=tokyonight&hide_border=true&border_radius=6" height="165" alt="streak graph" />
-</div>
