@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 92" width="100%" height="100%" role="img" aria-label="Nathan Schiavon — Lunar Telemetry Footer">
+  <defs>
+    <clipPath id="footer-clip-light">
+      <rect x="1" y="1" width="898" height="90" rx="7.5" />
+    </clipPath>
+    <style>
+      @keyframes beaconPing {
+        0% { r: 2; opacity: 0.9; }
+        100% { r: 22; opacity: 0; }
+      }
+      @keyframes starBlink {
+        0%, 100% { opacity: 0.8; }
+        50% { opacity: 0.2; }
+      }
+      .b-ping-1 { animation: beaconPing 2.8s ease-out infinite; }
+      .b-ping-2 { animation: beaconPing 2.8s ease-out 1.4s infinite; }
+      .f-star { animation: starBlink 3.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="91" rx="8" fill="#f3f2ee" stroke="#dbd8cf" stroke-width="1" />
+
+  <g clip-path="url(#footer-clip-light)">
+    <!-- Subtle Sky Stars above Lunar Horizon -->
+    <g shape-rendering="crispEdges" fill="#aba89e">
+      <rect x="330" y="18" width="2" height="2" class="f-star" />
+      <rect x="385" y="14" width="2" height="2" fill="#57554f" />
+      <rect x="444" y="22" width="2" height="2" class="f-star" />
+      <rect x="518" y="16" width="2" height="2" fill="#c25e1e" opacity="0.8" />
+      <rect x="562" y="24" width="2" height="2" />
+    </g>
+
+    <!-- Minimalist Lunar Horizon Silhouette -->
+    <path d="M 0 68 Q 160 60 320 65 T 620 62 T 900 67 L 900 92 L 0 92 Z" fill="#e9e7e1" />
+    <path d="M 0 68 Q 160 60 320 65 T 620 62 T 900 67" fill="none" stroke="#dbd8cf" stroke-width="1" />
+
+    <!-- Subtle Lunar Craters -->
+    <ellipse cx="300" cy="79" rx="18" ry="3.5" fill="none" stroke="#b6b2a6" stroke-width="1" opacity="0.65" />
+    <ellipse cx="605" cy="78" rx="14" ry="3" fill="none" stroke="#b6b2a6" stroke-width="1" opacity="0.55" />
+
+    <!-- Animated Telemetry Beacon Ping Rings -->
+    <circle cx="483" cy="39" r="2" fill="none" stroke="#c25e1e" stroke-width="1.1">
+      <animate attributeName="r" values="2;22" dur="2.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="483" cy="39" r="2" fill="none" stroke="#c25e1e" stroke-width="1.1">
+      <animate attributeName="r" values="2;22" dur="2.8s" begin="1.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0" dur="2.8s" begin="1.4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Exact Portfolio Ground Sprites (Astro Cat, Telemetry Beacon, Crystals) -->
+    <g shape-rendering="crispEdges">
+      <rect x="376" y="50" width="2" height="2" fill="#141413" />
+      <rect x="374" y="52" width="2" height="2" fill="#141413" />
+      <rect x="376" y="52" width="2" height="2" fill="#c25e1e" />
+      <rect x="378" y="52" width="2" height="2" fill="#141413" />
+      <rect x="372" y="54" width="2" height="2" fill="#141413" />
+      <rect x="374" y="54" width="2" height="2" fill="#c25e1e" />
+      <rect x="376" y="54" width="2" height="2" fill="#141413" />
+      <rect x="378" y="54" width="2" height="2" fill="#57554f" />
+      <rect x="380" y="54" width="2" height="2" fill="#141413" />
+      <rect x="370" y="56" width="4" height="2" fill="#141413" />
+      <rect x="374" y="56" width="2" height="2" fill="#c25e1e" />
+      <rect x="376" y="56" width="2" height="2" fill="#141413" />
+      <rect x="378" y="56" width="2" height="2" fill="#57554f" />
+      <rect x="380" y="56" width="4" height="2" fill="#141413" />
+      <rect x="368" y="58" width="2" height="2" fill="#141413" />
+      <rect x="370" y="58" width="2" height="2" fill="#57554f" />
+      <rect x="372" y="58" width="2" height="2" fill="#141413" />
+      <rect x="374" y="58" width="2" height="2" fill="#c25e1e" />
+      <rect x="376" y="58" width="6" height="2" fill="#141413" />
+      <rect x="382" y="58" width="2" height="2" fill="#57554f" />
+      <rect x="384" y="58" width="2" height="2" fill="#141413" />
+      <rect x="368" y="60" width="18" height="2" fill="#141413" />
+      <rect x="418" y="40" width="4" height="2" fill="#141413" />
+      <rect x="424" y="40" width="4" height="2" fill="#141413" />
+      <rect x="416" y="42" width="2" height="2" fill="#141413" />
+      <rect x="418" y="42" width="10" height="2" fill="#f3f2ee" />
+      <rect x="428" y="42" width="2" height="2" fill="#141413" />
+      <rect x="416" y="44" width="2" height="2" fill="#141413" />
+      <rect x="418" y="44" width="2" height="2" fill="#f3f2ee" />
+      <rect x="420" y="44" width="2" height="2" fill="#141413" />
+      <rect x="422" y="44" width="2" height="2" fill="#f3f2ee" />
+      <rect x="424" y="44" width="2" height="2" fill="#141413" />
+      <rect x="426" y="44" width="2" height="2" fill="#f3f2ee" />
+      <rect x="428" y="44" width="2" height="2" fill="#141413" />
+      <rect x="416" y="46" width="2" height="2" fill="#141413" />
+      <rect x="418" y="46" width="10" height="2" fill="#f3f2ee" />
+      <rect x="428" y="46" width="2" height="2" fill="#141413" />
+      <rect x="418" y="48" width="10" height="2" fill="#141413" />
+      <rect x="416" y="50" width="2" height="2" fill="#57554f" />
+      <rect x="418" y="50" width="10" height="2" fill="#141413" />
+      <rect x="416" y="52" width="2" height="2" fill="#57554f" />
+      <rect x="418" y="52" width="4" height="2" fill="#141413" />
+      <rect x="422" y="52" width="2" height="2" fill="#c25e1e" />
+      <rect x="424" y="52" width="4" height="2" fill="#141413" />
+      <rect x="416" y="54" width="12" height="2" fill="#141413" />
+      <rect x="430" y="54" width="2" height="2" fill="#141413" />
+      <rect x="416" y="56" width="14" height="2" fill="#141413" />
+      <rect x="416" y="58" width="14" height="2" fill="#141413" />
+      <rect x="418" y="60" width="4" height="2" fill="#141413" />
+      <rect x="424" y="60" width="4" height="2" fill="#141413" />
+      <rect x="482" y="38" width="2" height="2" fill="#c25e1e" />
+      <rect x="480" y="40" width="2" height="2" fill="#141413" />
+      <rect x="482" y="40" width="2" height="2" fill="#c25e1e" />
+      <rect x="484" y="40" width="2" height="2" fill="#141413" />
+      <rect x="482" y="42" width="2" height="2" fill="#141413" />
+      <rect x="478" y="44" width="10" height="2" fill="#141413" />
+      <rect x="480" y="46" width="6" height="2" fill="#141413" />
+      <rect x="482" y="48" width="2" height="2" fill="#141413" />
+      <rect x="480" y="50" width="6" height="2" fill="#141413" />
+      <rect x="480" y="52" width="2" height="2" fill="#141413" />
+      <rect x="482" y="52" width="2" height="2" fill="#57554f" />
+      <rect x="484" y="52" width="2" height="2" fill="#141413" />
+      <rect x="478" y="54" width="10" height="2" fill="#141413" />
+      <rect x="478" y="56" width="2" height="2" fill="#141413" />
+      <rect x="480" y="56" width="2" height="2" fill="#57554f" />
+      <rect x="482" y="56" width="2" height="2" fill="#141413" />
+      <rect x="484" y="56" width="2" height="2" fill="#57554f" />
+      <rect x="486" y="56" width="2" height="2" fill="#141413" />
+      <rect x="476" y="58" width="14" height="2" fill="#141413" />
+      <rect x="532" y="52" width="2" height="2" fill="#141413" />
+      <rect x="530" y="54" width="2" height="2" fill="#141413" />
+      <rect x="532" y="54" width="2" height="2" fill="#c25e1e" />
+      <rect x="534" y="54" width="2" height="2" fill="#141413" />
+      <rect x="528" y="56" width="2" height="2" fill="#141413" />
+      <rect x="530" y="56" width="2" height="2" fill="#c25e1e" />
+      <rect x="532" y="56" width="2" height="2" fill="#141413" />
+      <rect x="534" y="56" width="2" height="2" fill="#57554f" />
+      <rect x="536" y="56" width="2" height="2" fill="#141413" />
+      <rect x="526" y="58" width="4" height="2" fill="#141413" />
+      <rect x="530" y="58" width="2" height="2" fill="#c25e1e" />
+      <rect x="532" y="58" width="2" height="2" fill="#141413" />
+      <rect x="534" y="58" width="2" height="2" fill="#57554f" />
+      <rect x="536" y="58" width="4" height="2" fill="#141413" />
+      <rect x="524" y="60" width="2" height="2" fill="#141413" />
+      <rect x="526" y="60" width="2" height="2" fill="#57554f" />
+      <rect x="528" y="60" width="2" height="2" fill="#141413" />
+      <rect x="530" y="60" width="2" height="2" fill="#c25e1e" />
+      <rect x="532" y="60" width="6" height="2" fill="#141413" />
+      <rect x="538" y="60" width="2" height="2" fill="#57554f" />
+      <rect x="540" y="60" width="2" height="2" fill="#141413" />
+      <rect x="524" y="62" width="18" height="2" fill="#141413" />
+    </g>
+
+    <!-- Editorial Left & Right Sign-off -->
+    <text x="32" y="42" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.08em" fill="#7a766d">ORBITAL EDITORIAL // SIGNAL NOMINAL</text>
+    <text x="32" y="57" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#32312d">Nathan Schiavon · Observability &amp; SRE</text>
+
+    <text x="868" y="42" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.06em" fill="#7a766d">PORTFOLIO &amp; CASE STUDIES</text>
+    <text x="868" y="57" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#c25e1e">nathanschiavon.vercel.app ↗</text>
+  </g>
+</svg>

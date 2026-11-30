@@ -1,9 +1,11 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img src="./assets/header-dark.svg" width="100%" alt="Nathan Schiavon — Observability Engineer, SRE, Platform & DevOps" />
-  </picture>
+  <a href="https://nathanschiavon.vercel.app/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+      <img src="./assets/header-dark.svg" width="100%" alt="Nathan Schiavon — Observability Engineer, SRE, Platform & DevOps" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -21,21 +23,33 @@
   </a>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+  </picture>
+</p>
 
-### About
+### `01` · About
 
 **Observability Engineer, SRE & Platform-focused DevOps engineer** building reliable monitoring, end-to-end telemetry pipelines, and cloud-native infrastructure for distributed systems.
 
 - **Current Role:** Observability Engineer on global enterprise projects at **DXC Technology** — focused on full-stack visibility, ITSM & alerting automation, toil reduction, RCA, post-mortems, and MTTR optimization.
 - **Previous Experience:** Technical Lead & Observability/Infrastructure Analyst at **Trade Technology**, where I co-designed and built **Tradewatch**, a unified observability product integrating Security, APM, and Infrastructure telemetry.
-- **Software Engineering Edge:** Hands-on background in **Python, TypeScript/NestJS, Go, and PostgreSQL** — allowing me to go beyond dashboards to instrument applications with OpenTelemetry, build custom automation tooling, and ship internal platforms.
-- **Content & Community:** Sharing breakdowns on Observability, OpenTelemetry, AI & Automation, and Systems Architecture on [YouTube (@SchiavonNathan)](https://www.youtube.com/@SchiavonNathan).
+- **Software Engineering Edge:** Hands-on background in **Python, TypeScript/NestJS, Go, and PostgreSQL** — enabling direct OpenTelemetry application instrumentation, custom automation tooling, and internal platforms beyond standard dashboards.
+- **Technical Content:** Sharing analyses on Observability, OpenTelemetry, AI & Automation, and Systems Architecture on [YouTube (@SchiavonNathan)](https://www.youtube.com/@SchiavonNathan).
 - **Education:** B.Sc. in Software Engineering *(in progress, expected 2027)* & Associate Degree in Systems Analysis and Development *(UniCesumar)*.
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+  </picture>
+</p>
 
-### Observability & Engineering Stack
+### `02` · Observability & Engineering Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/OpenTelemetry-181816?style=for-the-badge&logo=opentelemetry&logoColor=d98245" alt="OpenTelemetry" />
@@ -59,9 +73,15 @@
 | **IaC, SRE & Automation** | Terraform, Python, Go, Bash / Shell Script, PowerShell, CI/CD, Rundeck, n8n, ITSM Automation, SLOs & Incident Response |
 | **Software Engineering** | TypeScript, Node.js, NestJS, React, PostgreSQL, REST APIs, Automated Testing (Jest) |
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+  </picture>
+</p>
 
-### Selected Work & Open-Source Projects
+### `03` · Selected Work & Repositories
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
@@ -72,11 +92,17 @@
 | **[zabbix-proxy-monitor](https://github.com/SchiavonNathan/zabbix-proxy-monitor)** | Proxy health monitor with service map & proactive alerting | Python, Flask, Zabbix API, JS |
 | **[unsupported-items-analyzer](https://github.com/SchiavonNathan/unsupported-items-analyzer)** | Automated diagnostics for failing monitoring items at scale | Python, Zabbix API |
 
-> Enterprise product & operational initiatives (**Tradewatch**, **ITSM & Toil Automation**) are documented in detail on my [portfolio](https://nathanschiavon.vercel.app/).
+> Enterprise case studies (**Tradewatch**, **ITSM & Toil Automation**) and hackathon highlights are documented on [nathanschiavon.vercel.app](https://nathanschiavon.vercel.app/).
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+  </picture>
+</p>
 
-### Certifications & Recognition
+### `04` · Certifications & Recognition
 
 | Credential / Award | Issuer | Year |
 | :--- | :--- | :---: |
@@ -87,9 +113,15 @@
 | **GitHub Foundations** | GitHub | 2025 |
 | **2× 2nd Place — NASA International Space Apps Challenge** | NASA Space Apps (Maringá) | 2024 · 2025 |
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+  </picture>
+</p>
 
-### GitHub Activity
+### `05` · Activity
 
 <p align="center">
   <picture>
@@ -97,4 +129,16 @@
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=SchiavonNathan&locale=en&mode=weekly&background=f3f2ee&border=dbd8cf&stroke=dbd8cf&ring=c25e1e&fire=c25e1e&currStreakNum=141413&sideNums=141413&currStreakLabel=c25e1e&sideLabels=5c5952&dates=7a766d&border_radius=8" />
     <img src="https://streak-stats.demolab.com?user=SchiavonNathan&locale=en&mode=weekly&background=111110&border=262522&stroke=262522&ring=d98245&fire=d98245&currStreakNum=eceae4&sideNums=eceae4&currStreakLabel=d98245&sideLabels=a19e95&dates=6e6b63&border_radius=8" height="165" alt="GitHub Streak Stats" />
   </picture>
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://nathanschiavon.vercel.app/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+      <img src="./assets/footer-dark.svg" width="100%" alt="Nathan Schiavon — Orbital Editorial Lunar Footer" />
+    </picture>
+  </a>
 </p>
