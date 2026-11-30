@@ -1,27 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="100%" height="100%" role="img" aria-label="Nathan Schiavon — Observability Engineer, SRE, Platform &amp; DevOps">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 306" width="100%" height="100%" role="img" aria-label="Nathan Schiavon — Observability Engineer, SRE, Platform &amp; DevOps">
   <defs>
     <clipPath id="outer-clip-dark">
-      <rect x="1" y="1" width="898" height="324" rx="7.5" />
+      <rect x="1" y="1" width="898" height="304" rx="7.5" />
     </clipPath>
 
     <clipPath id="sky-clip-dark">
       <rect x="1" y="1" width="898" height="106" />
     </clipPath>
-
-    <clipPath id="card-clip-dark">
-      <rect x="560" y="164" width="304" height="106" rx="6" />
-    </clipPath>
-
-    <linearGradient id="accent-fade-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#d98245" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#d98245" stop-opacity="0.26" />
-    </linearGradient>
-
-    <linearGradient id="scan-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#d98245" stop-opacity="0" />
-      <stop offset="50%" stop-color="#d98245" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#d98245" stop-opacity="0" />
-    </linearGradient>
 
     <linearGradient id="sky-fade-dark" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#111110" stop-opacity="0" />
@@ -32,11 +17,6 @@
       @keyframes twinkle {
         0%, 100% { opacity: 0.92; }
         50% { opacity: 0.28; }
-      }
-      @keyframes rocketGlide {
-        0% { transform: translate(170px, 40px); }
-        50% { transform: translate(620px, 34px); }
-        100% { transform: translate(170px, 40px); }
       }
       @keyframes rocketCruise {
         0% { transform: translate(-70px, 38px); }
@@ -58,18 +38,6 @@
         0%, 100% { opacity: 1; }
         50% { opacity: 0.35; }
       }
-      @keyframes scanX {
-        0% { transform: translateX(-70px); }
-        100% { transform: translateX(340px); }
-      }
-      @keyframes spanBreath {
-        0%, 100% { opacity: 0.88; }
-        50% { opacity: 0.48; }
-      }
-      @keyframes pingRing {
-        0% { r: 3; opacity: 0.85; }
-        100% { r: 16; opacity: 0; }
-      }
       .star-1 { animation: twinkle 3.1s ease-in-out infinite; }
       .star-2 { animation: twinkle 4.2s ease-in-out 1.1s infinite; }
       .star-3 { animation: twinkle 3.7s ease-in-out 2.2s infinite; }
@@ -78,17 +46,11 @@
       .exhaust-1 { animation: exhaustPulse 0.45s ease-in-out infinite; }
       .exhaust-2 { animation: exhaustPulse 0.45s ease-in-out 0.22s infinite; }
       .live-dot { animation: pulseDot 2.4s ease-in-out infinite; }
-      .scan-bar { animation: scanX 5.5s linear infinite; }
-      .span-a { animation: spanBreath 3.2s ease-in-out infinite; }
-      .span-b { animation: spanBreath 3.2s ease-in-out 0.8s infinite; }
-      .span-c { animation: spanBreath 3.2s ease-in-out 1.6s infinite; }
-      .span-d { animation: spanBreath 3.2s ease-in-out 2.4s infinite; }
-      .sat-ping { animation: pingRing 2.8s ease-out infinite; }
     </style>
   </defs>
 
   <!-- Main Editorial Canvas -->
-  <rect x="0.5" y="0.5" width="899" height="325" rx="8" fill="#111110" stroke="#262522" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="899" height="305" rx="8" fill="#111110" stroke="#262522" stroke-width="1" />
 
   <!-- ================================================= -->
   <!-- ORBITAL PIXEL-ART SKY BAND (Portfolio Signature)  -->
@@ -853,47 +815,16 @@
   <line x1="36" y1="154" x2="864" y2="154" stroke="#262522" stroke-width="1" />
 
   <!-- ================================================= -->
-  <!-- MAIN IDENTITY + TELEMETRY WATERFALL               -->
+  <!-- MAIN EDITORIAL IDENTITY BLOCK                     -->
   <!-- ================================================= -->
   <g>
-    <text x="36" y="200" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.03em" fill="#eceae4">Nathan Schiavon</text>
+    <text x="36" y="205" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.03em" fill="#eceae4">Nathan Schiavon</text>
 
-    <text x="36" y="229" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="500" fill="#d98245">Observability Engineer · SRE · Platform &amp; DevOps</text>
-
-    <text x="36" y="256" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9d9a90">End-to-end telemetry, cloud-native reliability &amp; operational automation.</text>
-  </g>
-
-  <!-- Minimalist OpenTelemetry Trace Waterfall Card -->
-  <g>
-    <rect x="560" y="164" width="304" height="106" rx="6" fill="#181816" stroke="#262522" stroke-width="1" />
-
-    <g clip-path="url(#card-clip-dark)">
-      <rect x="560" y="164" width="64" height="106" fill="url(#scan-grad-dark)" class="scan-bar" />
-    </g>
-
-    <text x="574" y="182" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.08em" fill="#6e6b63">TELEMETRY // TRACE WATERFALL</text>
-    <text x="850" y="182" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.06em" fill="#d98245">OTLP</text>
-    <line x1="574" y1="190" x2="850" y2="190" stroke="#262522" stroke-width="1" />
-
-    <text x="574" y="206" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#c9c6bd">gateway</text>
-    <rect x="652" y="199" width="198" height="9" rx="2" fill="#262522" />
-    <rect x="652" y="199" width="188" height="9" rx="2" fill="url(#accent-fade-dark)" class="span-a" />
-
-    <text x="574" y="224" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#c9c6bd">otel-col</text>
-    <rect x="652" y="217" width="198" height="9" rx="2" fill="#262522" />
-    <rect x="668" y="217" width="136" height="9" rx="2" fill="#eceae4" opacity="0.72" class="span-b" />
-
-    <text x="574" y="242" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#c9c6bd">lgtm/elk</text>
-    <rect x="652" y="235" width="198" height="9" rx="2" fill="#262522" />
-    <rect x="708" y="235" width="96" height="9" rx="2" fill="#d98245" opacity="0.82" class="span-c" />
-
-    <text x="574" y="260" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#c9c6bd">slo/itsm</text>
-    <rect x="652" y="253" width="198" height="9" rx="2" fill="#262522" />
-    <rect x="782" y="253" width="62" height="9" rx="2" fill="#9d9a90" opacity="0.78" class="span-d" />
+    <text x="36" y="234" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="#d98245">Observability Engineer · SRE · Platform &amp; DevOps</text>
   </g>
 
   <!-- Bottom Specification Line -->
-  <line x1="36" y1="286" x2="864" y2="286" stroke="#262522" stroke-width="1" />
-  <text x="36" y="309" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.06em" fill="#6e6b63">OPENTELEMETRY · ELASTIC · GRAFANA · KUBERNETES · AWS · TERRAFORM</text>
-  <text x="864" y="309" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.06em" fill="#eceae4">2× NASA SPACE APPS</text>
+  <line x1="36" y1="264" x2="864" y2="264" stroke="#262522" stroke-width="1" />
+  <text x="36" y="287" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.06em" fill="#6e6b63">ELASTIC · OPENTELEMETRY · PROMETHEUS · GRAFANA · ZABBIX · SPLUNK · DYNATRACE</text>
+  <text x="864" y="287" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.06em" fill="#eceae4">2× NASA SPACE APPS</text>
 </svg>
