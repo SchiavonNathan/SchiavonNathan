@@ -35,7 +35,7 @@
 
 **Observability Engineer, SRE & Platform-focused DevOps engineer** building reliable monitoring, end-to-end telemetry pipelines, and cloud-native infrastructure for distributed systems.
 
-- **Current Role:** Observability Engineer on global enterprise projects at **DXC Technology** — focused on full-stack visibility, ITSM & alerting automation, toil reduction, RCA, post-mortems, and MTTR optimization.
+- **Current Role:** **Observability Engineer** at **DXC Technology**, leading large-scale administration, deployment, and optimization of global observability environments across **Elastic Stack, OpenTelemetry, Prometheus, VictoriaMetrics, Zabbix, Splunk, and Dynatrace**. Technical lead on implementation and reliability improvement initiatives for major enterprise players including **Vale S.A., VLI, TecBan, and Carrefour** — combining SRE practices, ITSM & alerting automation, toil reduction, RCA, and MTTR optimization.
 - **Previous Experience:** Technical Lead & Observability/Infrastructure Analyst at **Trade Technology**, where I co-designed and built **Tradewatch**, a unified observability product integrating Security, APM, and Infrastructure telemetry.
 - **Software Engineering Edge:** Hands-on background in **Python, TypeScript/NestJS, Go, and PostgreSQL** — enabling direct OpenTelemetry application instrumentation, custom automation tooling, and internal platforms beyond standard dashboards.
 - **Technical Content:** Sharing analyses on Observability, OpenTelemetry, AI & Automation, and Systems Architecture on [YouTube (@SchiavonNathan)](https://www.youtube.com/@SchiavonNathan).
@@ -57,6 +57,8 @@
   <img src="https://img.shields.io/badge/Grafana_LGTM-181816?style=for-the-badge&logo=grafana&logoColor=d98245" alt="Grafana LGTM" />
   <img src="https://img.shields.io/badge/Prometheus-181816?style=for-the-badge&logo=prometheus&logoColor=eceae4" alt="Prometheus" />
   <img src="https://img.shields.io/badge/Zabbix_ZCU-181816?style=for-the-badge&logo=zabbix&logoColor=d98245" alt="Zabbix" />
+  <img src="https://img.shields.io/badge/Splunk-181816?style=for-the-badge&logo=splunk&logoColor=eceae4" alt="Splunk" />
+  <img src="https://img.shields.io/badge/Dynatrace-181816?style=for-the-badge&logo=dynatrace&logoColor=d98245" alt="Dynatrace" />
   <img src="https://img.shields.io/badge/Kubernetes-181816?style=for-the-badge&logo=kubernetes&logoColor=eceae4" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Terraform-181816?style=for-the-badge&logo=terraform&logoColor=d98245" alt="Terraform" />
   <img src="https://img.shields.io/badge/Docker-181816?style=for-the-badge&logo=docker&logoColor=eceae4" alt="Docker" />
@@ -68,7 +70,7 @@
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Observability & Monitoring** | OpenTelemetry, Elastic Stack (Elasticsearch, Logstash, Kibana, Beats, APM), Grafana Stack (Grafana, Prometheus, Loki, Tempo, Mimir), VictoriaMetrics, Jaeger, Zabbix (ZCU) |
+| **Observability & Monitoring** | OpenTelemetry, Elastic Stack (Elasticsearch, Logstash, Kibana, Beats, APM), Grafana Stack (Grafana, Prometheus, Loki, Tempo, Mimir), VictoriaMetrics, Splunk, Dynatrace, Jaeger, Zabbix (ZCU) |
 | **Cloud, Containers & Infra** | AWS, Oracle Cloud (OCI), Kubernetes (K8s), Docker, Linux, Windows Server, Virtualization, Networking (Fortinet) |
 | **IaC, SRE & Automation** | Terraform, Python, Go, Bash / Shell Script, PowerShell, CI/CD, Rundeck, n8n, ITSM Automation, SLOs & Incident Response |
 | **Software Engineering** | TypeScript, Node.js, NestJS, React, PostgreSQL, REST APIs, Automated Testing (Jest) |
