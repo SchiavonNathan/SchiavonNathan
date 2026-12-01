@@ -112,11 +112,10 @@
 
 | Credential / Award | Issuer | Year |
 | :--- | :--- | :---: |
-| **Elastic Observability Engineer** | Elastic | 2026 |
-| **Oracle Cloud Infrastructure 2025 Certified Foundations Associate** | Oracle | 2026 |
-| **Zabbix Certified User (ZCU)** | Zabbix | 2025 |
-| **LFS148: Getting Started with OpenTelemetry** | The Linux Foundation | 2025 |
-| **GitHub Foundations** | GitHub | 2025 |
+| **Elastic Observability Engineer** *(ID: C149367)* | Elastic | 2026 |
+| **[Oracle Cloud Infrastructure 2025 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=189AB2FB416E394DA8BCA3C2A45029EA8B8F8015F45915649A22B7E1E88C2549)** | Oracle | 2026 |
+| **Zabbix Certified User (ZCU)** *(ID: CU-2504-110)* | Zabbix | 2025 |
+| **[GitHub Foundations](https://www.credly.com/badges/3324343e-5470-4a6e-b986-ddd8cfd4949d/linked_in_profile)** | GitHub | 2025 |
 | **2× 2nd Place — NASA International Space Apps Challenge** | NASA Space Apps (Maringá) | 2024 · 2025 |
 
 <p align="center">
