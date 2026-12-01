@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://nathanschiavon.vercel.app/" target="_blank">
+  <a href="https://nathanschiavon.vercel.app/?lang=en" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nathanschiavon.vercel.app/" target="_blank">
+  <a href="https://nathanschiavon.vercel.app/?lang=en" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-nathanschiavon.vercel.app-d98245?style=for-the-badge&labelColor=181816" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/schiavonnathan/" target="_blank">
@@ -18,7 +18,7 @@
   <a href="https://www.youtube.com/@SchiavonNathan" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-@SchiavonNathan-181816?style=for-the-badge&logo=youtube&logoColor=d98245" alt="YouTube" />
   </a>
-  <a href="mailto:nathanmestrepk@gmail.com">
+  <a href="mailto:nathanschiavonn@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-181816?style=for-the-badge&logo=gmail&logoColor=eceae4" alt="Email" />
   </a>
 </p>
@@ -97,7 +97,7 @@
 | **[zabbix-proxy-monitor](https://github.com/SchiavonNathan/zabbix-proxy-monitor)** | Proxy health monitor with service map & proactive alerting | Python, Flask, Zabbix API, JS |
 | **[unsupported-items-analyzer](https://github.com/SchiavonNathan/unsupported-items-analyzer)** | Automated diagnostics for failing monitoring items at scale | Python, Zabbix API |
 
-> Enterprise case studies (**Tradewatch**, **ITSM & Toil Automation**) and hackathon highlights are documented on [nathanschiavon.vercel.app](https://nathanschiavon.vercel.app/).
+> Enterprise case studies (**Tradewatch**, **ITSM & Toil Automation**) and hackathon highlights are documented on [nathanschiavon.vercel.app](https://nathanschiavon.vercel.app/?lang=en).
 
 <p align="center">
   <picture>
@@ -139,7 +139,7 @@
 <br />
 
 <p align="center">
-  <a href="https://nathanschiavon.vercel.app/" target="_blank">
+  <a href="https://nathanschiavon.vercel.app/?lang=en" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
