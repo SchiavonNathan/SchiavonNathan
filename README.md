@@ -91,9 +91,9 @@
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
+| **[k8s-gitops-observability-platform](https://github.com/SchiavonNathan/k8s-gitops-observability-platform)** | Production-oriented Kubernetes platform with GitOps, observability, SLO burn-rate alerts, load testing & SRE runbooks | Kubernetes, Helm, ArgoCD, Prometheus, Grafana, Loki, k6, GitHub Actions |
 | **[kong-gateway-observability](https://github.com/SchiavonNathan/kong-gateway-observability)** | End-to-end API Gateway observability stack (metrics, logs & distributed tracing) | Kong, OpenTelemetry, Prometheus, Loki, Jaeger, Grafana |
 | **[terraform-aws-nginx-server](https://github.com/SchiavonNathan/terraform-aws-nginx-server)** | Infrastructure as Code provisioning on AWS | Terraform (HCL), AWS, Nginx |
-| **[p1-k8s-kind-helm](https://github.com/SchiavonNathan/p1-k8s-kind-helm)** | Local Kubernetes cluster & workload packaging with Helm | Kubernetes, Kind, Helm |
 | **[dashboards-grafana-portfolio](https://github.com/SchiavonNathan/dashboards-grafana-portfolio)** | Curated Grafana dashboards for infrastructure & service telemetry | Grafana, Prometheus, PromQL |
 | **[zabbix-proxy-monitor](https://github.com/SchiavonNathan/zabbix-proxy-monitor)** | Proxy health monitor with service map & proactive alerting | Python, Flask, Zabbix API, JS |
 | **[unsupported-items-analyzer](https://github.com/SchiavonNathan/unsupported-items-analyzer)** | Automated diagnostics for failing monitoring items at scale | Python, Zabbix API |
