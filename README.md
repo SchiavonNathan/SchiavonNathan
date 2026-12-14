@@ -65,10 +65,11 @@
   <img src="https://img.shields.io/badge/Terraform-181816?style=for-the-badge&logo=terraform&logoColor=eceae4" alt="Terraform" />
   <img src="https://img.shields.io/badge/Docker-181816?style=for-the-badge&logo=docker&logoColor=d98245" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-181816?style=for-the-badge&logo=linux&logoColor=eceae4" alt="Linux" />
-  <img src="https://img.shields.io/badge/Python-181816?style=for-the-badge&logo=python&logoColor=d98245" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-181816?style=for-the-badge&logo=typescript&logoColor=eceae4" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/NestJS-181816?style=for-the-badge&logo=nestjs&logoColor=d98245" alt="NestJS" />
-  <img src="https://img.shields.io/badge/PostgreSQL-181816?style=for-the-badge&logo=postgresql&logoColor=eceae4" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Go-181816?style=for-the-badge&logo=go&logoColor=d98245" alt="Go" />
+  <img src="https://img.shields.io/badge/Python-181816?style=for-the-badge&logo=python&logoColor=eceae4" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-181816?style=for-the-badge&logo=typescript&logoColor=d98245" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/NestJS-181816?style=for-the-badge&logo=nestjs&logoColor=eceae4" alt="NestJS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-181816?style=for-the-badge&logo=postgresql&logoColor=d98245" alt="PostgreSQL" />
 </p>
 
 | Domain | Technologies |
@@ -76,7 +77,7 @@
 | **Observability & Monitoring** | OpenTelemetry, Elastic Stack (Elasticsearch, Logstash, Kibana, Beats, APM), Grafana Stack (Grafana, Prometheus, Loki, Tempo, Mimir), VictoriaMetrics, Splunk, Dynatrace, Jaeger, Zabbix (ZCU) |
 | **Cloud, Containers & Platform** | AWS, Microsoft Azure, Oracle Cloud (OCI), Kubernetes (K8s), Docker, Linux, Windows Server, Virtualization, Networking (Fortinet) |
 | **IaC, DevOps & Automation** | Terraform, Python, Bash / Shell Scripting, PowerShell, CI/CD, Rundeck, n8n, ITSM Automation |
-| **Software Engineering** | TypeScript, Node.js, NestJS, React, PostgreSQL, REST APIs, Automated Testing (Jest) |
+| **Software Engineering** | Go, TypeScript, Node.js, NestJS, React, PostgreSQL, REST APIs, Automated Testing (Jest) |
 | **Reliability Engineering** | Proactive Alerting, Alert-Fatigue Reduction, Incident Troubleshooting, RCA, Post-Mortems & MTTR Optimization |
 
 <p align="center">
@@ -92,6 +93,7 @@
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
 | **[k8s-gitops-observability-platform](https://github.com/SchiavonNathan/k8s-gitops-observability-platform)** | Production-oriented Kubernetes platform with GitOps, observability, SLO burn-rate alerts, load testing & SRE runbooks | Kubernetes, Helm, ArgoCD, Prometheus, Grafana, Loki, k6, GitHub Actions |
+| **[vylt](https://github.com/SchiavonNathan/vylt)** · *[site](https://vyltbar-app.vercel.app)* | Minimalist Windows 11 taskbar peripheral battery monitor & media widget — single binary, zero dependencies, MSI/MSIX releases | Go, Win32 API, USB HID, BLE GATT, GitHub Actions |
 | **[kong-gateway-observability](https://github.com/SchiavonNathan/kong-gateway-observability)** | End-to-end API Gateway observability stack (metrics, logs & distributed tracing) | Kong, OpenTelemetry, Prometheus, Loki, Jaeger, Grafana |
 | **[terraform-aws-nginx-server](https://github.com/SchiavonNathan/terraform-aws-nginx-server)** | Infrastructure as Code provisioning on AWS | Terraform (HCL), AWS, Nginx |
 | **[dashboards-grafana-portfolio](https://github.com/SchiavonNathan/dashboards-grafana-portfolio)** | Curated Grafana dashboards for infrastructure & service telemetry | Grafana, Prometheus, PromQL |
