@@ -11,8 +11,7 @@
 <p align="left">
   <a href="https://nathanschiavon.vercel.app/?lang=en">Portfolio ↗</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/schiavonnathan/">LinkedIn ↗</a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@SchiavonNathan">YouTube ↗</a> &nbsp;·&nbsp;
-  <a href="mailto:nathanschiavonn@gmail.com">Email ↗</a>
+  <a href="https://www.youtube.com/@SchiavonNathan">YouTube ↗</a>
 </p>
 
 ### `01` · About
