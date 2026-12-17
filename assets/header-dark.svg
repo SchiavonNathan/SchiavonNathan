@@ -691,10 +691,8 @@
     </g>
   </g>
 
-  <text x="2" y="25" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">MARINGÁ, BR</text>
-
-  <text x="0" y="130" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.1">Nathan Schiavon</text>
-  <text x="2" y="166" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Observability · SRE · Platform Engineering</text>
+  <text x="0" y="118" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.1">Nathan Schiavon</text>
+  <text x="2" y="154" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Observability · SRE · Platform Engineering</text>
 
   <rect x="0" y="243" width="900" height="1" fill="url(#gyr-dark-rule)" />
 </svg>
