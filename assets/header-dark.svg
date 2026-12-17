@@ -39,6 +39,10 @@
       <stop offset="48%" stop-color="#38bdf8" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
     </linearGradient>
+    <linearGradient id="gyr-dark-spark-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
   </defs>
 
   <ellipse cx="748" cy="88" rx="140" ry="76" fill="url(#gyr-dark-glow)" />
@@ -595,14 +599,23 @@
   <text x="0" y="76" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.0">Nathan Schiavon</text>
   <text x="2" y="108" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Observability · SRE · Platform Engineering</text>
 
-  <g id="commits-stat" aria-label="Total commits since 2023">
+  <!-- TELEMETRY-START -->
+  <g id="commits-stat" aria-label="1,363 commits since 2023, 65 in the last 30 days">
     <g stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.85">
       <line x1="2" y1="133.5" x2="5.5" y2="133.5" />
       <circle cx="8.5" cy="133.5" r="2.7" />
       <line x1="11.5" y1="133.5" x2="15" y2="133.5" />
     </g>
-    <text x="22" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.2"><tspan id="commit-count" fill="#e6edf3" font-weight="600">1,362</tspan><tspan fill="#8b949e"> commits since </tspan><tspan id="commit-since" fill="#8b949e">2023</tspan></text>
+    <text x="22" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.2"><tspan id="commit-count" fill="#e6edf3" font-weight="600">1,363</tspan><tspan fill="#8b949e"> commits since </tspan><tspan id="commit-since" fill="#8b949e">2023</tspan><tspan fill="#484f58"> · </tspan><tspan id="commit-30d" fill="#38bdf8" font-weight="600">65</tspan><tspan fill="#8b949e"> in 30d</tspan></text>
+    <g id="activity-sparkline" aria-label="Weekly activity over the last 20 weeks">
+      <line x1="313" y1="138.5" x2="427" y2="138.5" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="0.75" />
+      <path d="M313,137.9 L319,134 L325,131.9 L331,134.3 L337,136.1 L343,138.2 L349,138.5 L355,127.7 L361,123.5 L367,133.1 L373,134.9 L379,137.9 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,138.5 L415,130.1 L421,133.4 L427,131 L427,138.5 L313,138.5 Z" fill="url(#gyr-dark-spark-fill)" />
+      <path d="M313,137.9 L319,134 L325,131.9 L331,134.3 L337,136.1 L343,138.2 L349,138.5 L355,127.7 L361,123.5 L367,133.1 L373,134.9 L379,137.9 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,138.5 L415,130.1 L421,133.4 L427,131" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.92" />
+      <circle cx="427" cy="131" r="4" fill="#38bdf8" opacity="0.22" />
+      <circle cx="427" cy="131" r="1.9" fill="#7dd3fc" />
+    </g>
   </g>
+  <!-- TELEMETRY-END -->
 
   <rect x="0" y="175" width="900" height="1" fill="url(#gyr-dark-rule)" />
 </svg>
