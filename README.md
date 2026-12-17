@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://nathanschiavon.vercel.app/?lang=en" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=1363-44d367" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=1363-44d367" />
-      <img src="./assets/header-dark.svg?v=1363-44d367" width="100%" alt="Nathan Schiavon — Observability, SRE & Platform Engineering" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=1364-c767a9" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=1364-c767a9" />
+      <img src="./assets/header-dark.svg?v=1364-c767a9" width="100%" alt="Nathan Schiavon — Observability, SRE & Platform Engineering" />
     </picture>
   </a>
 </p>
