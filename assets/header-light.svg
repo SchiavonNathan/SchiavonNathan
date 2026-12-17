@@ -601,7 +601,7 @@
       <circle cx="8.5" cy="133.5" r="2.7" />
       <line x1="11.5" y1="133.5" x2="15" y2="133.5" />
     </g>
-    <text x="22" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.2"><tspan id="commit-count" fill="#1f2328" font-weight="600">1,361</tspan><tspan fill="#57606a"> commits since </tspan><tspan id="commit-since" fill="#57606a">2023</tspan></text>
+    <text x="22" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.2"><tspan id="commit-count" fill="#1f2328" font-weight="600">1,362</tspan><tspan fill="#57606a"> commits since </tspan><tspan id="commit-since" fill="#57606a">2023</tspan></text>
   </g>
 
   <rect x="0" y="175" width="900" height="1" fill="url(#gyr-light-rule)" />
