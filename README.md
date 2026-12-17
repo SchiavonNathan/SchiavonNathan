@@ -20,7 +20,7 @@ Designing scalable telemetry pipelines, cloud-native platforms, and reliable dis
 
 - **Now:** Observability Engineer at **DXC Technology**, scaling multi-cloud telemetry platforms for enterprise environments *(Vale, VLI, TecBan, Carrefour)*.
 - **Previously:** Technical Lead at **Trade Technology**, co-designing **Tradewatch** *(unified Security, APM & Infrastructure platform)*.
-- **Open Source:** Contributing to open-source and building automation/tooling in **Go**, **Python**, and **TypeScript**.
+- **Open Source:** Building systems tooling and cloud-native platforms in **Go**, **Python**, and **TypeScript** — including [**Vylt**](https://github.com/SchiavonNathan/vylt) *(Pure Go)* and [**k8s-gitops-observability-platform**](https://github.com/SchiavonNathan/k8s-gitops-observability-platform) *(Go + Kubernetes GitOps + OTel)*.
 - **Content:** Deep-dives on OpenTelemetry, SRE & AI engineering on [YouTube](https://www.youtube.com/@SchiavonNathan).
 
 <p align="center">
@@ -37,5 +37,5 @@ Designing scalable telemetry pipelines, cloud-native platforms, and reliable dis
 | :--- | :--- |
 | **Observability** | OpenTelemetry, Elastic Stack (ELK & APM), Grafana LGTM (Prometheus, Loki, Tempo, Mimir), VictoriaMetrics, Splunk, Dynatrace, Jaeger, Zabbix |
 | **Cloud & Platform** | AWS, Microsoft Azure, OCI, Kubernetes, Helm, ArgoCD (GitOps), Docker, Linux |
-| **IaC & Automation** | Terraform, Python, Bash, GitHub Actions, CI/CD |
+| **IaC & Automation** | Terraform, Go, Python, Bash, GitHub Actions, CI/CD |
 | **Software & SRE** | Go, TypeScript, Node.js, NestJS, PostgreSQL, SLOs/SLIs, Alert-Fatigue Reduction, RCA & MTTR |
