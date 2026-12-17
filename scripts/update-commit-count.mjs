@@ -17,6 +17,7 @@ const SVG_FILES = [
   resolve(REPO_ROOT, "assets/header-dark.svg"),
   resolve(REPO_ROOT, "assets/header-light.svg"),
 ];
+const README_FILE = resolve(REPO_ROOT, "README.md");
 
 async function graphql(query, variables = {}) {
   const response = await fetch("https://api.github.com/graphql", {
@@ -134,6 +135,16 @@ async function main() {
       await writeFile(filePath, updated, "utf8");
       changedFiles += 1;
     }
+  }
+
+  const readmeOriginal = await readFile(README_FILE, "utf8");
+  const readmeUpdated = readmeOriginal.replace(
+    /(\.\/assets\/header-(?:dark|light)\.svg)(?:\?v=\d+)?/g,
+    `$1?v=${totalCommits}`,
+  );
+  if (readmeUpdated !== readmeOriginal) {
+    await writeFile(README_FILE, readmeUpdated, "utf8");
+    changedFiles += 1;
   }
 
   console.log(
