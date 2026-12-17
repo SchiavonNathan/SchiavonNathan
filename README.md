@@ -20,7 +20,7 @@ Designing scalable telemetry pipelines, cloud-native platforms, and reliable dis
 
 - **Now:** Observability Engineer at **DXC Technology**, scaling multi-cloud telemetry platforms for enterprise environments *(Vale, VLI, TecBan, Carrefour)*.
 - **Previously:** Technical Lead at **Trade Technology**, co-designing **Tradewatch** *(unified Security, APM & Infrastructure platform)*.
-- **Open Source:** Building systems tooling and cloud-native platforms in **Go**, **Python**, and **TypeScript** — including [**Vylt**](https://github.com/SchiavonNathan/vylt) *(Pure Go)* and [**k8s-gitops-observability-platform**](https://github.com/SchiavonNathan/k8s-gitops-observability-platform) *(Go + Kubernetes GitOps + OTel)*.
+- **Open Source:** Building systems tooling and cloud-native platforms in **Go**, **Python**, and **TypeScript** — including [**Vylt**](https://github.com/SchiavonNathan/vylt) *(Pure Go)*.
 - **Content:** Deep-dives on OpenTelemetry, SRE & AI engineering on [YouTube](https://www.youtube.com/@SchiavonNathan).
 
 <p align="center">
