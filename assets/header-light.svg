@@ -609,10 +609,10 @@
     <text x="22" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.2"><tspan id="commit-count" fill="#1f2328" font-weight="600">1,369</tspan><tspan fill="#57606a"> commits since </tspan><tspan id="commit-since" fill="#57606a">2023</tspan><tspan fill="#8c959f"> · </tspan><tspan id="commit-30d" fill="#2563eb" font-weight="600">71</tspan><tspan fill="#57606a"> in 30d</tspan></text>
     <g id="activity-sparkline" aria-label="Weekly activity over the last 20 weeks">
       <line x1="313" y1="138.5" x2="427" y2="138.5" stroke="#2563eb" stroke-opacity="0.16" stroke-width="0.75" />
-      <path d="M313,137.9 L319,134 L325,131.9 L331,134.3 L337,136.1 L343,138.2 L349,138.5 L355,127.7 L361,123.5 L367,133.1 L373,134.9 L379,137.9 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,138.5 L415,130.1 L421,133.4 L427,129.2 L427,138.5 L313,138.5 Z" fill="url(#gyr-light-spark-fill)" />
-      <path d="M313,137.9 L319,134 L325,131.9 L331,134.3 L337,136.1 L343,138.2 L349,138.5 L355,127.7 L361,123.5 L367,133.1 L373,134.9 L379,137.9 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,138.5 L415,130.1 L421,133.4 L427,129.2" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.92" />
-      <circle cx="427" cy="129.2" r="4" fill="#2563eb" opacity="0.22" />
-      <circle cx="427" cy="129.2" r="1.9" fill="#1d4ed8" />
+      <path d="M313,134 L319,131.9 L325,134.3 L331,136.1 L337,138.2 L343,138.5 L349,127.7 L355,123.5 L361,133.1 L367,134.9 L373,137.9 L379,138.5 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,130.1 L415,133.4 L421,129.2 L427,138.5 L427,138.5 L313,138.5 Z" fill="url(#gyr-light-spark-fill)" />
+      <path d="M313,134 L319,131.9 L325,134.3 L331,136.1 L337,138.2 L343,138.5 L349,127.7 L355,123.5 L361,133.1 L367,134.9 L373,137.9 L379,138.5 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,130.1 L415,133.4 L421,129.2 L427,138.5" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.92" />
+      <circle cx="427" cy="138.5" r="4" fill="#2563eb" opacity="0.22" />
+      <circle cx="427" cy="138.5" r="1.9" fill="#1d4ed8" />
     </g>
   </g>
   <!-- TELEMETRY-END -->
