@@ -600,19 +600,19 @@
   <text x="2" y="108" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Observability · SRE · Platform Engineering</text>
 
   <!-- TELEMETRY-START -->
-  <g id="commits-stat" aria-label="1,369 commits since 2023, 71 in the last 30 days">
+  <g id="commits-stat" aria-label="1,370 commits since 2023, 72 in the last 30 days">
     <g stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.85">
       <line x1="2" y1="133.5" x2="5.5" y2="133.5" />
       <circle cx="8.5" cy="133.5" r="2.7" />
       <line x1="11.5" y1="133.5" x2="15" y2="133.5" />
     </g>
-    <text x="22" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.2"><tspan id="commit-count" fill="#e6edf3" font-weight="600">1,369</tspan><tspan fill="#8b949e"> commits since </tspan><tspan id="commit-since" fill="#8b949e">2023</tspan><tspan fill="#484f58"> · </tspan><tspan id="commit-30d" fill="#38bdf8" font-weight="600">71</tspan><tspan fill="#8b949e"> in 30d</tspan></text>
+    <text x="22" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.2"><tspan id="commit-count" fill="#e6edf3" font-weight="600">1,370</tspan><tspan fill="#8b949e"> commits since </tspan><tspan id="commit-since" fill="#8b949e">2023</tspan><tspan fill="#484f58"> · </tspan><tspan id="commit-30d" fill="#38bdf8" font-weight="600">72</tspan><tspan fill="#8b949e"> in 30d</tspan></text>
     <g id="activity-sparkline" aria-label="Weekly activity over the last 20 weeks">
       <line x1="313" y1="138.5" x2="427" y2="138.5" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="0.75" />
-      <path d="M313,134 L319,131.9 L325,134.3 L331,136.1 L337,138.2 L343,138.5 L349,127.7 L355,123.5 L361,133.1 L367,134.9 L373,137.9 L379,138.5 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,130.1 L415,133.4 L421,129.2 L427,138.5 L427,138.5 L313,138.5 Z" fill="url(#gyr-dark-spark-fill)" />
-      <path d="M313,134 L319,131.9 L325,134.3 L331,136.1 L337,138.2 L343,138.5 L349,127.7 L355,123.5 L361,133.1 L367,134.9 L373,137.9 L379,138.5 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,130.1 L415,133.4 L421,129.2 L427,138.5" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.92" />
-      <circle cx="427" cy="138.5" r="4" fill="#38bdf8" opacity="0.22" />
-      <circle cx="427" cy="138.5" r="1.9" fill="#7dd3fc" />
+      <path d="M313,134 L319,131.9 L325,134.3 L331,136.1 L337,138.2 L343,138.5 L349,127.7 L355,123.5 L361,133.1 L367,134.9 L373,137.9 L379,138.5 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,130.1 L415,133.4 L421,129.2 L427,138.2 L427,138.5 L313,138.5 Z" fill="url(#gyr-dark-spark-fill)" />
+      <path d="M313,134 L319,131.9 L325,134.3 L331,136.1 L337,138.2 L343,138.5 L349,127.7 L355,123.5 L361,133.1 L367,134.9 L373,137.9 L379,138.5 L385,138.5 L391,138.5 L397,138.5 L403,138.5 L409,130.1 L415,133.4 L421,129.2 L427,138.2" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.92" />
+      <circle cx="427" cy="138.2" r="4" fill="#38bdf8" opacity="0.22" />
+      <circle cx="427" cy="138.2" r="1.9" fill="#7dd3fc" />
     </g>
   </g>
   <!-- TELEMETRY-END -->
